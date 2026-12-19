@@ -660,45 +660,173 @@ nav ul{
 
 @media(max-width:600px){
 
-.hero{
+    /* =========================
+       HEADER
+    ========================= */
 
-    padding:20px;
+    nav{
+        padding:12px 16px;
+        gap:10px;
+    }
 
-}
+    header .logo img{
+        width:42px;
+        height:42px;
+    }
 
-.hero h1{
+    nav ul{
+        gap:12px;
+        font-size:12px;
+    }
 
-    font-size:36px;
 
-    line-height:1.2;
+    /* =========================
+       HERO
+    ========================= */
 
-}
+    .hero{
+        min-height:100svh;
+        padding:20px;
+    }
 
-.hero p{
+    .hero-content{
+        width:100%;
+    }
 
-    font-size:16px;
+    .hero h1{
+        font-size:clamp(30px, 9vw, 42px);
+        line-height:1.25;
+        letter-spacing:2px;
+        margin-bottom:16px;
+    }
 
-}
+    .hero h3{
+        font-size:15px;
+        letter-spacing:2px;
+        margin-bottom:18px;
+    }
 
-.button{
+    .hero p{
+        font-size:15px;
+        line-height:1.8;
+        margin-bottom:30px;
+    }
 
-    width:100%;
+    .button{
+        width:100%;
+        max-width:280px;
+        padding:14px 25px;
+    }
 
-    text-align:center;
 
-}
+    /* =========================
+       SECTION
+    ========================= */
 
-.cards{
+    section{
+        margin:40px 12px;
+        padding:28px 20px;
+        border-radius:22px;
+    }
 
-    grid-template-columns:1fr;
+    section h2{
+        font-size:24px;
+        margin-bottom:20px;
+    }
 
-}
+    section p{
+        font-size:14px;
+        line-height:1.9;
+    }
 
-section h2{
 
-    font-size:26px;
+    /* =========================
+       MOVIE
+    ========================= */
 
-}
+    .video{
+        border-radius:14px;
+    }
+
+    .video iframe{
+        aspect-ratio:16/9;
+        height:auto;
+    }
+
+
+    /* =========================
+       WORKS
+    ========================= */
+
+    .cards{
+        grid-template-columns:1fr;
+        gap:20px;
+        margin-top:25px;
+    }
+
+    .card{
+        border-radius:18px;
+    }
+
+    .card-body{
+        padding:18px;
+    }
+
+    .card h3{
+        font-size:18px;
+        margin-bottom:6px;
+    }
+
+    .card p{
+        font-size:13px;
+    }
+
+    /* スマホではホバーがないので
+       再生ボタンを常に少し表示 */
+    .play-button{
+        opacity:1;
+        transform:translate(-50%,-50%) scale(.85);
+        width:58px;
+        height:58px;
+        font-size:24px;
+    }
+
+
+    /* =========================
+       CONTACT
+    ========================= */
+
+    .contact-text{
+        text-align:center;
+        font-size:14px;
+    }
+
+    .sns{
+        gap:12px;
+        margin-top:20px;
+    }
+
+    .sns a{
+        min-width:100px;
+        padding:13px 20px;
+        font-size:14px;
+    }
+
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    footer{
+        margin-top:50px;
+        padding:35px 20px;
+        font-size:12px;
+    }
+
+
+    /* =========================
+       TOP BUTTON
+    ========================= */
 
 }
 
@@ -800,6 +928,11 @@ section h2{
     white-space: nowrap;
 }
 
+#mix .precautions {
+    margin: 10px 0 0 70px;
+    font-size: 15px;
+}
+
 @media (max-width: 600px) {
     #mix .mix-subtitle {
         font-size: 24px;
@@ -829,10 +962,5 @@ section h2{
         font-size: 13px;
         gap: 5px;
     }
-}
-
-#mix .precautions {
-    margin: 10px 0 0 70px;
-    font-size: 15px;
 }
 
