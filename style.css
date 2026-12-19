@@ -962,5 +962,9 @@ nav ul{
         font-size: 13px;
         gap: 5px;
     }
+
+    #mix .precautions {
+        margin-top: 30px;
+    }
 }
 
